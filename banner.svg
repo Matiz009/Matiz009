@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Mati ul Rehman — AI for Earth Observation and Climate Resilience">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1b2a"/>
+      <stop offset="0.6" stop-color="#14324a"/>
+      <stop offset="1" stop-color="#1d4d5c"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <!-- contour lines (terrain motif) -->
+  <g fill="none" stroke="#5fb3c9" stroke-opacity="0.18" stroke-width="1.4">
+    <path d="M700 300 C760 220 860 200 930 140 S1080 60 1200 70"/>
+    <path d="M740 300 C800 235 890 222 960 165 S1100 95 1200 105"/>
+    <path d="M780 300 C840 250 920 245 990 190 S1115 130 1200 140"/>
+    <path d="M820 300 C880 265 950 268 1020 215 S1130 165 1200 175"/>
+    <path d="M860 300 C915 280 980 290 1050 240 S1145 200 1200 210"/>
+    <path d="M660 300 C720 205 830 180 900 115 S1060 25 1200 35"/>
+  </g>
+  <!-- river -->
+  <path d="M1200 255 C1120 250 1080 210 1010 225 S900 300 860 300" fill="none" stroke="#3aa0d8" stroke-opacity="0.55" stroke-width="3"/>
+  <!-- satellite swath -->
+  <g stroke="#e8f1f5" stroke-opacity="0.22">
+    <line x1="1010" y1="20" x2="900" y2="300" stroke-width="1"/>
+    <line x1="1090" y1="20" x2="1060" y2="300" stroke-width="1"/>
+  </g>
+  <g transform="translate(1050 34)">
+    <rect x="-7" y="-5" width="14" height="10" rx="1.5" fill="#e8f1f5" fill-opacity="0.85"/>
+    <rect x="-27" y="-3" width="17" height="6" fill="#5fb3c9" fill-opacity="0.85"/>
+    <rect x="10" y="-3" width="17" height="6" fill="#5fb3c9" fill-opacity="0.85"/>
+  </g>
+  <text x="64" y="128" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="50" font-weight="700" fill="#ffffff">Mati ul Rehman</text>
+  <text x="66" y="176" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" fill="#bfe3ee">AI for Earth Observation &amp; Climate Resilience</text>
+  <text x="66" y="222" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#8fb4c4" letter-spacing="1">SOFTWARE ENGINEER  ·  GEOSPATIAL ML  ·  INSTRUCTOR  ·  LAHORE, PAKISTAN</text>
+</svg>
