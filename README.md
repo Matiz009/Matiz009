@@ -35,7 +35,6 @@ I'm a software engineer from Lahore, Pakistan. I use **satellite data and machin
 
 ### 📄 Publications
 - Peer-reviewed paper in **software testing** (undergraduate research)
-- Paper on **AI-supported disclosure of psychological trauma**
 
 ### 🎓 Background
 - **BS Software Engineering**, COMSATS University Islamabad. Ranked **4th in class**, on scholarship.
@@ -46,4 +45,4 @@ I'm a software engineer from Lahore, Pakistan. I use **satellite data and machin
 
 ---
 
-📫 [LinkedIn](https://www.linkedin.com/in/mati-ul-rehman-) · open to MSc/PhD research opportunities and collaborations in Earth observation, geo-AI and climate resilience.
+📫 [LinkedIn](https://www.linkedin.com/in/mati-ul-rehman-) · [Upwork](https://www.upwork.com/freelancers/~0193f3975eff0003a8) · open to MSc/PhD research opportunities and collaborations in Earth observation, geo-AI and climate resilience.
