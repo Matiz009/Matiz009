@@ -10,7 +10,7 @@ I'm a software engineer from Lahore, Pakistan. I use **satellite data and machin
 
 | Project | What it does | Stack |
 |---|---|---|
-| **[Swat River flood, Aug 2025](https://github.com/Matiz009/swat-flood-exposure-2025)** | Maps the flash flood's footprint (flood water vs debris/scour) along the Mingora–Kalam valley with Sentinel-1 radar, Sentinel-2 imagery and a Random Forest. Spatial block validation, land-cover exposure per river reach. | openEO (CDSE), GDAL, scikit-learn |
+| **[Swat River flood, Aug 2025](https://github.com/Matiz009/swat-flood-exposure-2025)** · [live](https://swat-flood-exposure-2025.vercel.app) | Maps the flash flood's footprint (flood water vs debris/scour) along the Mingora–Kalam valley with Sentinel-1 radar, Sentinel-2 imagery and a Random Forest. Spatial block validation, land-cover exposure per river reach. | openEO (CDSE), GDAL, scikit-learn |
 | **[2022 Sindh floods: rainfall anomaly](https://github.com/Matiz009/wapor-sindh-floods-2022)** · [live](https://wapor-sindh-floods-2022.vercel.app/) | FAO WaPOR v3 precipitation over the Lower Indus: Jul–Sep 2022 reached **301 % of normal**. Cloud-optimised raster subsetting, UTM reprojection, anomaly maps. | GDAL, ILWISPy, NumPy |
 
 ### 🧩 Products & software
