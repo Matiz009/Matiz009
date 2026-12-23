@@ -1,6 +1,6 @@
 <p align="center"><img src="banner.svg" alt="Mati ul Rehman — AI for Earth Observation & Climate Resilience" width="100%"></p>
 
-I'm a software engineer from Lahore, Pakistan. I use **satellite data and machine learning to understand floods, rainfall and land change**, the climate risks Pakistan lives with. I have 6 years of building software (full-stack, automation, low-code) and teaching it, and I now apply that engineering to Earth observation: reproducible pipelines from Copernicus data to maps that people can act on.
+I'm a software engineer from Lahore, Pakistan. I use **satellite data and machine learning to understand floods, rainfall and air pollution**, the climate risks Pakistan lives with. I have 6 years of building software (full-stack, automation, low-code) and teaching it, and I now apply that engineering to Earth observation: reproducible pipelines from Copernicus data to maps that people can act on.
 
 **Long-term goal:** a research lab in Pakistan that turns geospatial data and AI into evidence for climate and water policy.
 
@@ -10,8 +10,10 @@ I'm a software engineer from Lahore, Pakistan. I use **satellite data and machin
 
 | Project | What it does | Stack |
 |---|---|---|
+| **[Lahore smog, 2022–2026](https://github.com/Matiz009/lahore-smog-2026)** · [live](https://lahore-smog-2026.vercel.app) | Smog seasons compared with ground PM2.5 stations, Sentinel-5P NO₂, VIIRS fires and weather. On the same stations and days, October 2026 was **35 % cleaner** than 2025, but November barely changed (−5 %). NO₂ rose **40 %** within 10 km of central Lahore from spring to smog season, but not at 100–150 km. | openEO (CDSE), GeoPandas, Rasterio, OpenAQ, NASA FIRMS |
 | **[Swat River flood, Aug 2025](https://github.com/Matiz009/swat-flood-exposure-2025)** · [live](https://swat-flood-exposure-2025.vercel.app) | Maps the flash flood's footprint (flood water vs debris/scour) along the Mingora–Kalam valley with Sentinel-1 radar, Sentinel-2 imagery and a Random Forest. Validated against UNOSAT: **26 of 35** damaged buildings fall inside the map, which flags under 1 % of the area (about 98× chance). | openEO (CDSE), GDAL, scikit-learn |
-| **[2022 Sindh floods: rainfall anomaly](https://github.com/Matiz009/wapor-sindh-floods-2022)** · [live](https://wapor-sindh-floods-2022.vercel.app/) | FAO WaPOR v3 precipitation over the Lower Indus: Jul–Sep 2022 reached **301 % of normal**. Cloud-optimised raster subsetting, UTM reprojection, anomaly maps. | GDAL, ILWISPy, NumPy |
+| **[2022 Sindh floods: rainfall anomaly](https://github.com/Matiz009/wapor-sindh-floods-2022)** · [live](https://wapor-sindh-floods-2022.vercel.app/) | FAO WaPOR v3 precipitation over the Lower Indus: Jul–Sep 2022 reached **301 % of normal**. Checked against NASA IMERG: WaPOR gets the monthly timing right (**r = 0.93**) but is 29 % drier, mostly in August. | GDAL, ILWISPy, NumPy, IMERG |
+| **[Pakistan flood segmentation](https://github.com/Matiz009/pakistan-flood-segmentation)** · [live](https://pakistan-flood-segmentation.vercel.app/) · *in progress* | Can a flood model trained on other countries map Pakistan's floods? A Sentinel-1 U-Net on Sen1Floods11 with all 28 Pakistan chips held out of training. Data step done; training next. | PyTorch, U-Net, Rasterio |
 
 ### 🧩 Products & software
 
@@ -25,11 +27,12 @@ I'm a software engineer from Lahore, Pakistan. I use **satellite data and machin
 
 ### 🔬 Research interests
 - **Earth observation for hazards:** flood mapping, SAR + optical fusion, exposure analysis
+- **Air quality from space:** combining satellite, ground-station and weather data
 - **Geospatial machine learning:** weak supervision, spatially honest validation, reproducible pipelines
 - **Trustworthy software:** testing, reliability and human-centric AI
 
 ### 🧰 Tools
-**Geospatial:** Sentinel-1/2 · openEO · GDAL/OGR · ILWISPy · QGIS · Copernicus DEM · ESA WorldCover · FAO WaPOR  
+**Geospatial:** Sentinel-1/2/5P · openEO · GDAL/OGR · GeoPandas · Rasterio · ILWISPy · QGIS · Copernicus DEM · ESA WorldCover · FAO WaPOR  
 **ML & data:** Python · NumPy · scikit-learn · pandas · xarray · Matplotlib  
 **Engineering:** React · Node.js · Flutter · Supabase · Azure · DevOps · Bubble · Lovable
 
